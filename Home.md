@@ -119,6 +119,11 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues at http://dev.mconf.org/redmine/projects/mconf-web/issues)
 
+**26/05/2013**
+
+* #770: Updated the information and layout of the footer.
+* Fix wrong user information on login.
+
 **17/05/2013**
 
 * #718: Rooms that belongs to disabled users or spaces cannot be accessed
