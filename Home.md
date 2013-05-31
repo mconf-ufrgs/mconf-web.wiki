@@ -119,10 +119,11 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues at http://dev.mconf.org/redmine/projects/mconf-web/issues)
 
-**next release**
+**31/05/2013**
 
+* #724: Fix error when sending webconference invitations to multiple emails.
 * #775: Fix dialog box that shows the user data from the federation.
-  * **Important:** Requires an update in the configurations of Apache. See [this page](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth#configuration) for instructions. [This file](https://github.com/mconf/mconf-web/blob/master/config/webserver/apache2_shibboleth.example) points to the file with the content that should be updated.
+  * **Important:** Requires an update in the configurations of Apache. See [this page](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth#configuration) for instructions. [This link](https://github.com/mconf/mconf-web/blob/master/config/webserver/apache2_shibboleth.example) points to the file with the content that should be updated.
 * #770: Improve the layout of the footer in the frontpage.
 
 **26/05/2013**
