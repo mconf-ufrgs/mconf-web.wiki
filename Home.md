@@ -111,13 +111,13 @@ Atualizar a crontab:
 ```bash
 bundle exec whenever --update-crontab mconf-web --set environment=production --roles db
 ```
-Mais detalhes sobre as versões do Mconf-Web em [changelog e road map](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
+Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
 
 Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
 
 ## Changelog
 
-(list of issues at [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
+(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
 
 **31/05/2013**
 
