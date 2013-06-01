@@ -6,9 +6,9 @@ O código da aplicação está em `https://github.com/mconf-ufrgs/mconf-web`, qu
 
 ## Instalação
 
-Seguir o guia padrão de instalação do Mconf-Web que está [MconfWebDeploymentManual nesta página], observando o seguinte:
+Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual), observando o seguinte:
 
-* Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#3._Download_the_application), baixar a aplicação do endereço `git://github.com/mconf-ufrgs/mconf-web.git`.
+* Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#3-download-the-application), baixar a aplicação do endereço `git://github.com/mconf-ufrgs/mconf-web.git`.
 * Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o branch master: `git checkout master`.
 
 ## Instalação e configuração shibboleth
@@ -26,7 +26,7 @@ Após instalar a aplicação, acessar o endereço `/admin` da mesma (e.g. `http:
 
 Após entrar com a conta `admin`, a senha deste usuário pode ser modificada acessando a página "account".
 
-Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Configuring)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#Restart).
+Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Configuring-the-Website)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
 
 Configurações básicas:
 
@@ -84,7 +84,7 @@ Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastr
 
 ## Atualização de versão
 
-Atualizar a versão do software (baixar nova versão do branch "ufrgs"):
+Atualizar a versão do software (baixar nova versão do branch `ufrgs`):
 
 ```bash
 cd ~/mconf-web/current
@@ -113,11 +113,11 @@ bundle exec whenever --update-crontab mconf-web --set environment=production --r
 ```
 Mais detalhes sobre as versões do Mconf-Web em [changelog e road map](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
 
-Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#Restart).
+Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
 
 ## Changelog
 
-(list of issues at http://dev.mconf.org/redmine/projects/mconf-web/issues)
+(list of issues at [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
 
 **31/05/2013**
 
