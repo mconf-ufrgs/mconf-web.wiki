@@ -121,29 +121,36 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 **_in development_**
 
-* #671: Ignore blank timezones (if the user has a blank timezone will use the site's timezone).
+* [#817] When a user tries to access the page to send a join request to a space he is already a member he is redirected to the space's home page.
+* [#829] Added a button to force meetings to be closed.
+* [#808] When an anonymous user access a space he sees a simple button to join the conference instead of a button with a dropdown menu as shown to logged users.
+* [#813] Fix errors when editing the name of a space.
+* [#822] When a private space is created the webconference room is also created as private.
+* [#774] Fix the tab webconference of public spaces requiring authentication for anonymous users.
+* [#812] Fix unclosed \<b\> tags in the user's home page.
+* [#671] Ignore blank timezones (if the user has a blank timezone will use the site's timezone).
 
 **31/05/2013**
 
-* #724: Fix error when sending webconference invitations to multiple emails.
-* #775: Fix dialog box that shows the user data from the federation.
+* [#724] Fix error when sending webconference invitations to multiple emails.
+* [#775] Fix dialog box that shows the user data from the federation.
   * **Important:** Requires an update in the configurations of Apache. See [this page](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth#configuration) for instructions. [This link](https://github.com/mconf/mconf-web/blob/master/config/webserver/apache2_shibboleth.example) points to the file with the content that should be updated.
-* #770: Improve the layout of the footer in the frontpage.
+* [#770] Improve the layout of the footer in the frontpage.
 
 **26/05/2013**
 
-* #770: Updated the information and layout of the footer.
+* [#770] Updated the information and layout of the footer.
 * Fix wrong user information on login.
 
 **17/05/2013**
 
-* #718: Rooms that belongs to disabled users or spaces cannot be accessed
-* #759: Removed text that says that the user can change his room id (he can't)
-* #766: Fix bug causing errors when trying to update a space (name, description, logo, etc)
-* #731: When a user tried to accept and invitation to join a space he was asked to create a new account, but creating new accounts is disabled in the site
-* #728: Fix huge horizontal scroll bar when uploading profile picture
-* #737: Minimum length for logins is now 1 char
-* #530: Add options to configure an external help page (when configured the website will have links pointing to http://www.ufrgs.br/cpd/servicos/redes-e-comunicacao/webconferencia-mconf)
+* [#718] Rooms that belongs to disabled users or spaces cannot be accessed
+* [#759] Removed text that says that the user can change his room id (he can't)
+* [#766] Fix bug causing errors when trying to update a space (name, description, logo, etc)
+* [#731] When a user tried to accept and invitation to join a space he was asked to create a new account, but creating new accounts is disabled in the site
+* [#728] Fix huge horizontal scroll bar when uploading profile picture
+* [#737] Minimum length for logins is now 1 char
+* [#530] Add options to configure an external help page (when configured the website will have links pointing to http://www.ufrgs.br/cpd/servicos/redes-e-comunicacao/webconferencia-mconf)
 * Updated translations
 
 **10/05/2013**
