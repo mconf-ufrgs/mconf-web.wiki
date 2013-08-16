@@ -122,6 +122,7 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 **15/08/2013**
 
 * [#926] Allow more types of users to record meetings.
+* [#944] Users should only be able to record in rooms they are moderators of.
 * [#918] Fix wrong layout in the footer in some pages that prevented buttons from being clicked.
 * [#908] Fix permission error when a user tried to update all of his recordings (in `/home/recordings`).
 * [#874] Add links to the documentation in the frontpage.
