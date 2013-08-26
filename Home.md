@@ -119,6 +119,10 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [bf84637aaf](https://github.com/mconf-ufrgs/mconf-web/commit/bf84637aafe6448ffceee9bb3684b81344e9ed9c))
 
+**26/08/2013**
+
+* [#874] Add links to the documentation of "Mconf on Moodle" in the frontpage.
+
 **15/08/2013**
 
 * [#926] Allow more types of users to record meetings.
