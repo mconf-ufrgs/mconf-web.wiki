@@ -119,7 +119,7 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [c4556c5967](https://github.com/mconf-ufrgs/mconf-web/commit/c4556c5967e263bd8845c96269e0c9597ee1c206))
 
-_**In development**_
+**07/10/2013**
 
 * [#984] Fix wrong message in the email sent to the admins of a space confirming that a user
 accepted or rejected an invitation to join the space.
