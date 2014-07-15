@@ -37,7 +37,7 @@ Para a autenticação Shibboleth:
 
 * Enable Shibboleth: habilitar
 * Shibboleth environment variables (nota: separar itens com uma nova linha):
-    ```bash
+    ```
 cn
 mail
 ufrgsVinculo
