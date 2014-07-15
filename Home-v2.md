@@ -34,6 +34,12 @@ Configurações básicas:
 
 * Application Domain: colocar o domínio atribuído ao site.
 * Language: `pt-br`
+* Allow users to create new accounts: *--não marcar--*
+* Enable event module: *--marcar--*
+* Timezone: `(GMT-03:00) Brasília`
+* Application domain: `mconf.ufrgs.br`
+* Automatically set the recording flag when creating a web conference: *--marcar--*
+* Require admins to approve new registrations: *--não marcar--*
 
 Para a autenticação Shibboleth:
 
