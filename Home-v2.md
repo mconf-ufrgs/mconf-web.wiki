@@ -8,16 +8,16 @@ O código da aplicação está em `https://github.com/mconf-ufrgs/mconf-web`, qu
 
 ## Instalação
 
-Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual), observando o seguinte:
+Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment), observando o seguinte:
 
-* Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#3-download-the-application), baixar a aplicação do endereço `git://github.com/mconf-ufrgs/mconf-web.git`.
-* Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o branch master: `git checkout master`.
+* Na "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", baixar a aplicação do endereço `git://github.com/mconf-ufrgs/mconf-web.git`.
+* Ainda nesta seção, no lugar de `git checkout master`, utilizar o branch master: `git checkout production`.
 
 ## Instalação e configuração shibboleth
 
-1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-SSL)
-2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth)
-  * Algumas configurações do Shibboleth devem ser adaptadas pra federação da UFRGS. <font color=red>TODO: instruções do que deve ser adaptado</font>
+1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/SSL)
+2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Shibboleth)
+  * Algumas configurações do Shibboleth devem ser adaptadas pra federação da UFRGS. **TODO: instruções do que deve ser adaptado.**
 
 ## Configuração inicial
 
@@ -28,22 +28,25 @@ Após instalar a aplicação, acessar o endereço `/admin` da mesma (e.g. `http:
 
 Após entrar com a conta `admin`, a senha deste usuário pode ser modificada acessando a página "account".
 
-Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Configuring-the-Website)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
+Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Configuring-the-Website)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Deployment#restart).
 
 Configurações básicas:
 
 * Application Domain: colocar o domínio atribuído ao site.
 * Language: `pt-br`
-* Allow users to create new accounts: *--não marcar--*
+* Allow users to create new accounts: *--desmarcar--*
 * Enable event module: *--marcar--*
 * Timezone: `(GMT-03:00) Brasília`
 * Application domain: `mconf.ufrgs.br`
 * Automatically set the recording flag when creating a web conference: *--marcar--*
-* Require admins to approve new registrations: *--não marcar--*
+* Require admins to approve new registrations: *--desmarcar--*
+* Enable event module: *--marcar--*
+* Enable local authentication: *--marcar--*
+* Allow users to create new accounts:  *--desmarcar--*
 
 Para a autenticação Shibboleth:
 
-* "Shibboleth: Enable": habilitar
+* "Shibboleth: Enable": *--marcar--*
 * "Shibboleth: Environment variables":
 
     ```
@@ -57,6 +60,7 @@ shib-.*
 * "Shibboleth: Field for name": `cn`
 * "Shibboleth: Field for principal name (unique ID)": `mail`
 * "Shibboleth: Field for login": `uid`
+* "Shibboleth: Always create new account": *--marcar--*
 
 Com essas configurações o acesso através da federação já deve estar funcionando.
 
@@ -94,36 +98,14 @@ Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastr
 
 ## Atualização de versão
 
-Atualizar a versão do software (baixar nova versão do branch `ufrgs`):
+Os passos para atualizar a versão estão descritos [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment#update), com a única diferença que o branch a ser utilizado é o `production`, portanto use o comando abaixo no local apropriado:
 
 ```bash
-cd ~/mconf-web/current
-git pull
-git checkout ufrgs
-git pull origin ufrgs
+git checkout production
 ```
 
-Atualizar as dependências:
+Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/RoadMap).
 
-```bash
-git submodule update
-bundle install --without=development test
-```
-
-Migrar o banco de dados:
-
-```bash
-bundle exec rake db:migrate RAILS_ENV=production
-```
-
-Atualizar a crontab:
-
-```bash
-bundle exec whenever --update-crontab mconf-web --set environment=production --roles db
-```
-Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
-
-Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
 
 ## Changelog
 
