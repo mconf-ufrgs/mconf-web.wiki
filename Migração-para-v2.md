@@ -1,5 +1,3 @@
-_<font color=red>Note: this is a currently draft</font>_
-
 ## Notes
 
 This guide shows how to migrate from Mconf-Web 0.8.1 to Mconf-Web 2.0. **A lot** was modified in the application and in the server setup and configurations, so read the instructions carefully and be aware that it might take some time to finish all the steps necessary.
