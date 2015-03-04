@@ -210,7 +210,7 @@ crontab -l
 
 ### Replace God by Monit
 
-Remove God (**be carefull, it will remove all files associated with God!**):
+Remove God:
 
 ```bash
 # if you removed RVM you don't need this next command, all gems have already been removed
@@ -271,7 +271,3 @@ More information that might help you with the migration:
 * Attachments were moved from `attachments/` to `/private/uploads/attachments/`. There's a migration to migrate from the old files to the new ones that will make the database consistent, but will not remove obsolete attachments from the disk. The migration has a lot of output messages to indicate attachments that are being removed. Search for the string "attachment being removed from the database (but not from the disk!)" when migrating the database if you want to know the files that can be removed.
 * To find possible errors when migrating the logos, search for the string: `error saving the target:`. You shouldn't worry about the warnings `WARN: Migration found a logo without a proper owner, logo will be lost` they are normal (the same logos were stored in several files, one for each resolution; most of them are ignored in the migration, generating this warning).
 * The database migration might take some long minutes to finish, depending on how big is your database. The slowest steps are usually these: `GenerateNewLogos`, `RemoveMetadataFromRooms`, `MigrateEventsToMwebEvents`, `CreateRecentActivities`, and `GenerateNewAttachments`.
-
-# ToDo
-
-* Update https://github.com/mconf/mconf-web-caphub
