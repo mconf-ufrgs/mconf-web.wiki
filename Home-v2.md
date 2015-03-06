@@ -10,8 +10,20 @@ O código da aplicação está em `https://github.com/mconf-ufrgs/mconf-web`, qu
 
 Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment), observando o seguinte:
 
-* Na "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", baixar a aplicação do endereço `git://github.com/mconf-ufrgs/mconf-web.git`.
-* Ainda nesta seção, no lugar de `git checkout master`, utilizar o branch master: `git checkout production`.
+* Na seção "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", substituir o comando:
+
+    ```bash
+git clone git://github.com/mconf/mconf-web.git /var/www/mconf-web/current
+    ```
+
+    Por:
+
+    ```bash
+git clone git://github.com/mconf-ufrgs/mconf-web.git /var/www/mconf-web/current
+    ```
+
+* Ainda nesta seção, no lugar de `git checkout master`, utilizar o comando: `git checkout production`.
+
 
 ## Instalação e configuração shibboleth
 
@@ -21,7 +33,7 @@ Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](htt
 
 ## Configuração inicial
 
-Após instalar a aplicação, acessar o endereço `/admin` da mesma (e.g. `http://mconf-teste.ufrgs.br/admin`) e logar com o usuário admin padrão:
+Após instalar a aplicação, acessar o endereço `/login` da mesma (e.g. `http://mconf-teste.ufrgs.br/login`) e logar com o usuário admin padrão:
 
 * Username: `admin`
 * Senha: `admin`
@@ -88,7 +100,7 @@ Configurações do SMTP para utilizar um **servidor de emails no localhost**:
 * SMTP authentication type: *--deixar em branco--*
 * SMTP sender: `ufrgs@mconf.org` (ou outro)
 
-Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastrado. Modifcar as configurações deste servidor para:
+Na aba "Web Conference", haverá um servidor de web conferência já pré-cadastrado. Modifcar as configurações deste servidor para:
 
 * Name: `Default Server`
 * URL: `http://lb.mconf.org/bigbluebutton/api`
