@@ -1,8 +1,10 @@
-## Notes
+## Notas
 
-This guide shows how to migrate from Mconf-Web 0.8.1 to Mconf-Web 2.0. **A lot** was modified in the application and in the server setup and configurations, so read the instructions carefully and be aware that it might take some time to finish all the steps necessary.
+Este manual mostra como migrar do Mconf-Web 0.8.1 para o Mconf-Web 2.0. Esta versão do manual é uma adaptação feita para UFRGS do manual criado para a migração "base" do Mconf-Web, e por este motivo está em inglês.
 
-If you run into any issue during the migration, first take a look at the "migration notes" at the end of this page, you might find the help you need there. If you need help, contact us on [our mailing list](https://groups.google.com/forum/#!forum/mconf-dev).
+Muitas coisas mudaram da versão antiga da aplicação para esta nova, portanto execute os passos abaixo com cuidado.
+
+
 
 ## Preparation
 
@@ -37,7 +39,7 @@ Execute the steps below in the order they appear in this guide.
 
 ### Install new packages
 
-Install all packages needed by the new version of Mconf-Web following the section "[System Packages](https://github.com/mconf/mconf-web/wiki/Deployment#system-packages)" of the installation manual.
+Install all packages needed by the new version of Mconf-Web following the section "[System Packages](https://github.com/mconf/mconf-web/wiki/Deployment#system-packages)" of the installation manual (only this section, that ends as the section "Ruby" starts).
 
 ### Replace RVM by rbenv
 
