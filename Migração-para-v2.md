@@ -119,7 +119,7 @@ Remove the following lines from the file `.git/config`:
     url = git://github.com/mconf/station.git
 ```
 
-Open the file `.bundle/config` and check if it has an entry pointing to the old application path (`~/mconf-web/current`). If it does, change it to the new path `/var/www/mconf-web/current` and save the file.
+Open the file `.bundle/config` (if exists, otherwise just ignore this instruction) and check if it has an entry pointing to the old application path (`~/mconf-web/current`). If it does, change it to the new path `/var/www/mconf-web/current` and save the file.
 
 Install the gems:
 
