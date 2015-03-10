@@ -72,6 +72,7 @@ Once RVM is properly removed, proceed to the standard installation of rbenv, rub
 $ cd ~/mconf-web/current
 
 $ git fetch --all
+$ git checkout .
 $ git checkout master
 $ git reset --hard origin/master
 $ git checkout production
@@ -144,6 +145,14 @@ $ RAILS_ENV=production bundle exec rake db:migrate | tee db-migration.txt
 ```
 
 This migration was tested with different databases with a lot of data in them. But it is always possible that your database will have something unexpected that can break the migration or generate inconsistent data. So keep the `db-migration.txt` for as long as you can, so you can look at it later if needed.
+
+### Generate new secrets
+
+This command will change the secret keys used by the application for cookies and passwords.
+
+```bash
+$ RAILS_ENV=production bundle exec rake secret:reset
+```
 
 ### Compile the assets
 
