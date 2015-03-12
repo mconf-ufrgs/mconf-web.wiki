@@ -159,7 +159,7 @@ $ RAILS_ENV=production bundle exec rake secret:reset
 This will compile all assets (javascripts and stylesheets) that are used by the clients. It usually takes a few minutes to complete.
 
 ```bash
-$ RAILS_ENV=production bundle exec rake assets:precompile
+$ RAILS_ENV=production RAILS_GROUPS=assets bundle exec rake assets:precompile
 ```
 
 ### Update Passenger and Apache's configurations
