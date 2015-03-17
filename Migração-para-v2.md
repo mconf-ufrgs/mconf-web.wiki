@@ -244,6 +244,15 @@ $ cd /var/www/mconf-web/current
 $ RAILS_ENV=production bundle exec rake bigbluebutton_rails:recordings:update
 ```
 
+### Update the configurations
+
+There are new options available in the website configurations. Let's set some of them to the values we need:
+
+```bash
+$ cd /var/www/mconf-web/current
+$ RAILS_ENV=production bundle exec rails runner 'Site.current.update_attributes(webconf_auto_record: true, registration_enabled: false, shib_always_new_account: true, events_enabled: true, shib_principal_name_field: "mail")'
+```
+
 ## Database consistency
 
 Some changes in how models are validated might have made some data in your database inconsistent. You can check possible inconsistencies with:
