@@ -1,5 +1,3 @@
-**Este é um rascunho, não utilize esta página ainda!**
-
 ## Mconf-Web UFRGS
 
 Documentação para instalação do portal web da UFRGS.
