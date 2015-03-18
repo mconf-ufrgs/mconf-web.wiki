@@ -110,13 +110,35 @@ Na aba "Web Conference", haverá um servidor de web conferência já pré-cadast
 
 ## Atualização de versão
 
-Os passos para atualizar a versão estão descritos [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment#update), com a única diferença que o branch a ser utilizado é o `production`, portanto use o comando abaixo no local apropriado:
+Inicie atualizando o código da aplicação
 
 ```bash
-git checkout production
+$ cd /var/www/mconf-web/current
+$ git checkout production
+$ git pull origin production
 ```
 
-Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/RoadMap).
+Atualize as dependências:
+
+```bash
+$ bundle install --without=development test
+```
+
+Migre o banco de dados:
+
+```bash
+$ RAILS_ENV=production bundle exec rake db:migrate
+```
+
+Recompile os assets:
+
+```bash
+$ bundle exec rake RAILS_ENV=production RAILS_GROUPS=assets assets:precompile
+```
+
+Para finalizar, [reinicie o servidor](https://github.com/mconf/mconf-web/wiki/Deployment#restart).
+
+Existem alguns arquivos de configuração (as configurações do monit, por exemplo) que não são atualizados automaticamente com os comandos acima. Para saber se algo mais precisa ser feito, consulte o changelog da aplicação abaixo. Para informações sobre o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/RoadMap).
 
 
 ## Changelog
