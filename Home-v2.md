@@ -116,6 +116,8 @@ $ git checkout production
 $ git pull origin production
 ```
 
+É possível que o último comando do bloco acima resulte em um erro, um conflito, caso você possua mudanças locais. Se isso acontecer, você terá que analisar as mudanças locais e resolver os conflitos manualmente. Se precisar de ajuda contate o suporte informando a saída do comando `git diff`.
+
 Atualize as dependências:
 
 ```bash
