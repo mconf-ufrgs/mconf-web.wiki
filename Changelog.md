@@ -7,7 +7,7 @@
 
 A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre elas estão a correção de diversos bugs, atualização de praticamente todas as bibliotecas base, melhorias no desempenho e segurança e um design mais agradável para o usuário.
 
-A lista completa de mudanças é bastante extensa. Os tickets que foram incluídos nessa versão podem ser vistos em http://dev.mconf.org/redmine/versions/1 e http://dev.mconf.org/redmine/versions/43.
+A lista completa de mudanças é bastante extensa. Uma lista com as mudanças principais pode ser vista no [Changelog do Mconf-Web base](https://github.com/mconf/mconf-web/wiki/RoadMap#current-development-release-20). Além disso, os tickets que foram incluídos nessa versão podem ser vistos em http://dev.mconf.org/redmine/versions/1 e http://dev.mconf.org/redmine/versions/43.
 
 A migração para esta versão é mais complexa que uma atualização de versão tradicional. Foi elaborado um guia específico para essa migração, que está em [[Migração para a nova versão|Migração-para-2.0-instalando-em-uma-nova-máquina]].
 
