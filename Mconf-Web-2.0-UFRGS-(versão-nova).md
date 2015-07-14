@@ -1,35 +1,11 @@
 ## Mconf-Web UFRGS
 
-Documentação para instalação do portal web da UFRGS.
+Documentação do portal Mconf-Web da UFRGS.
 
 O código da aplicação está em `https://github.com/mconf-ufrgs/mconf-web`, que é uma versão customizada do original em `https://github.com/mconf/mconf-web`.
 
-## Instalação
 
-Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment), observando o seguinte:
-
-* Na seção "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", substituir o comando:
-
-    ```bash
-git clone git://github.com/mconf/mconf-web.git /var/www/mconf-web/current
-    ```
-
-    Por:
-
-    ```bash
-git clone git://github.com/mconf-ufrgs/mconf-web.git /var/www/mconf-web/current
-    ```
-
-* Ainda nesta seção, no lugar de `git checkout master`, utilizar o comando: `git checkout production`.
-
-
-## Instalação e configuração shibboleth
-
-1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/SSL)
-2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Shibboleth)
-  * Algumas configurações do Shibboleth devem ser adaptadas pra federação da UFRGS. **TODO: instruções do que deve ser adaptado.**
-
-## Configuração inicial
+## Configurações
 
 Após instalar a aplicação, acessar o endereço `/login` da mesma (e.g. `http://mconf-teste.ufrgs.br/login`) e logar com o usuário admin padrão:
 
