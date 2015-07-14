@@ -9,7 +9,7 @@ A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre
 
 A lista completa de mudanças é bastante extensa. Os tickets que foram incluídos nessa versão podem ser vistos em http://dev.mconf.org/redmine/versions/1 e http://dev.mconf.org/redmine/versions/43.
 
-A migração para esta versão é mais complexa que uma atualização de versão tradicional. Foi elaborado um guia específico para essa migração, que está em [[Migração para v2]].
+A migração para esta versão é mais complexa que uma atualização de versão tradicional. Foi elaborado um guia específico para essa migração, que está em [[Migração para a nova versão|Migração-para-2.0-instalando-em-uma-nova-máquina]].
 
 
 **01/12/2013 _(última atualização para a versão 0.8)_**
