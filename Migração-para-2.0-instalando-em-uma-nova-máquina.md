@@ -25,3 +25,9 @@ Concluída a instalação do portal, habilitar as funcionalidades:
 
 1. SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/SSL)
 2. Shibboleth: [ver manual](https://github.com/mconf/mconf-web/wiki/Shibboleth)
+
+
+# Segundo passo: Migrar dados e arquivos da versão antiga e verificação da migração
+
+Existe um manual de migração feito para o Mconf-Web base que contém informações sobre essas duas etapas. Portanto, basta seguir o [step 2](https://github.com/mconf/mconf-web/wiki/Migrate-from-0.8.1-to-2.0-by-installing-a-new-server#second-step-migrate-data-and-files) e [step 3](https://github.com/mconf/mconf-web/wiki/Migrate-from-0.8.1-to-2.0-by-installing-a-new-server#third-step-cleanup) desse guia, exatamente como descritas lá.
+
