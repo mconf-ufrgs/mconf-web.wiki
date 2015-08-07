@@ -22,6 +22,7 @@
 * [[MWEB#1482](http://dev.mconf.org/redmine/issues/1482)] Improve the options to playback/download recordings with better strings, tooltips, and making links to files trigger a download of the file instead of a playback.
 * [[MWEB#1530](http://dev.mconf.org/redmine/issues/1530)] Fix notifications not being sent for join requests and invitations.
 * [[MWEB#1141](http://dev.mconf.org/redmine/issues/1141)] Now the configs of a web conference server are automatically fetched and saved in the db. The list of layouts will then be automatically updated to match the list in the web conference server.
+* [[MWEB#1571](http://dev.mconf.org/redmine/issues/1571)] Added localization for layout names.
 * [[MWEB#1512](http://dev.mconf.org/redmine/issues/1512)] Disable spaces when the last admin is disabled or destroyed.
 * [[MWEB#1547](http://dev.mconf.org/redmine/issues/1547)] Form to invite people to a conference wasn't focusing the right component and generated error.
 * [[MWEB#1554](http://dev.mconf.org/redmine/issues/1554)] Require authentication in the feedback form.
@@ -36,8 +37,15 @@
 * [[MWEB#1616](http://dev.mconf.org/redmine/issues/1616)] Send "invitation-url" as metadata when creating a room, used by the mobile client.
 * [[MWEB#1480](http://dev.mconf.org/redmine/issues/1480)] Resque notification workers should test if object must still be notified by the time it's run, preventing double or missing notifications due to race conditions.
 * [[MWEB#1639](http://dev.mconf.org/redmine/issues/1639)] Change redirection of the cancel button when editing a user's account to go back to the home page, when the user is editing his own account, or to go back to the user management page, when an admin is editing a user's account.
-
-
+* [[MWEB#1552](http://dev.mconf.org/redmine/issues/1552)] Allow space admins to remove users from the space.
+* [[MWEB#1651](http://dev.mconf.org/redmine/issues/1651)] Added a rake task to generate dial numbers for all rooms.
+* [[MWEB#1475](http://dev.mconf.org/redmine/issues/1475)] Fix issues when web conference servers are removed and created again.
+* [[MWEB#1604](http://dev.mconf.org/redmine/issues/1604)] Global admins can now add users to spaces. THe user will receive a notification about it. Only available for global admins, not for space admins.
+* [[MWEB#1676](http://dev.mconf.org/redmine/issues/1676)] Fix bug when filtering past events by ASC order in a space.
+* [[MWEB#1636](http://dev.mconf.org/redmine/issues/1636),[MWEB#1637](http://dev.mconf.org/redmine/issues/1637)] Add support for BigBlueButton 0.9. The API stays the same, but now the application accepts set the web conference server's version to 0.9.
+* [[MWEB#1685](http://dev.mconf.org/redmine/issues/1685)] Fix the total number of spaces in the management page.
+* [[MWEB#1695](http://dev.mconf.org/redmine/issues/1695)] Remove unnecessary calls to `setConfigXML` when there are no options specified by the user.
+* [[MWEB#1704](http://dev.mconf.org/redmine/issues/1704)] Allow global admins to edit the background image of web conference rooms (works for Mconf-Live only, not available on BigBlueButton).
 * Update the default apache config to prevent the BEAST attack
 * Fix recent activities for destroyed attachments
 * Create a recent activity when the logo of a space is updated.
@@ -56,13 +64,19 @@
 * Use case-insensitive search for users on LDAP sign in.
 * Allow sign in using email on LDAP.
 * Use resque-timeout-lock to prevent jobs from being executed more than once.
-
-
+* Update multiple libraries to prevent security risks.
+* Made radio and checkbox inputs look better.
+* Several security fixes, see [PR #111](https://github.com/mconf/mconf-web/pull/111).
+* Clarify in which timezones events are shown.
+* Validate uniqueness of user email to show better errors when a user tries to register with an email that is already registered.
 
 Note:
 
-* Requires an update in Apache's host configuration.
-* Requires an update in monit's config file.
+* Requires an update of Apache's configuration file.
+* Requires an update of monit's configuration file.
+* Requires an update of logrotate's configuration file.
+
+
 **19/03/2015 _(migração para a versão 2)_**
 
 A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre elas estão a correção de diversos bugs, atualização de praticamente todas as bibliotecas base, melhorias no desempenho e segurança e um design mais agradável para o usuário.
