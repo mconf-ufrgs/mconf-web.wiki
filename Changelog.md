@@ -16,6 +16,11 @@
 * [[MWEB#1502](http://dev.mconf.org/redmine/issues/1502)] Global admins can accept their own request to a space and choose the role.
 * [[MWEB#1297](http://dev.mconf.org/redmine/issues/1297)] Use a single simple and clean layout for all emails. Also reviewed the content of several emails.
 * [[MWEB#1522](http://dev.mconf.org/redmine/issues/1522)] Use complete links in all emails (e.g. "http://mconf.org/login" instead of "[login](http://mconf.org/login)").
+* [[MWEB#1140](http://dev.mconf.org/redmine/issues/1140)] Fetch and store default web conference configurations. Used to make the list of conference layouts dynamic.
+* [[MWEB#1511](http://dev.mconf.org/redmine/issues/1511)] Don't remove a user's posts when the user is removed.
+* [[MWEB#1482](http://dev.mconf.org/redmine/issues/1482)] Improve the options to playback/download recordings with better strings, tooltips, and making links to files trigger a download of the file instead of a playback.
+* [[MWEB#1530](http://dev.mconf.org/redmine/issues/1530)] Fix notifications not being sent for join requests and invitations.
+* [[MWEB#1141](http://dev.mconf.org/redmine/issues/1141)] Now the configs of a web conference server are automatically fetched and saved in the db. The list of layouts will then be automatically updated to match the list in the web conference server.
 * Update the default apache config to prevent the BEAST attack
 * Fix recent activities for destroyed attachments
 * Create a recent activity when the logo of a space is updated.
@@ -23,6 +28,9 @@
 * Participant can now cancel registration on event via email.
 * Search for more than one word separatly in user management.
 * Setup mailcatcher (development only).
+* Correctly highlight multiple words when searching for users in the management page.
+
+*** Add different filters to user manage search
 
 
 **19/03/2015 _(migração para a versão 2)_**
