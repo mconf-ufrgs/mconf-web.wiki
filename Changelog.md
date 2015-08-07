@@ -14,6 +14,7 @@
 * [[MWEB#1481](http://dev.mconf.org/redmine/issues/1481)] Web conference rooms of private spaces are now create as public by default.
 * [[MWEB#1153](http://dev.mconf.org/redmine/issues/1153)] Allow admins to permanently remove users and spaces.
 * [[MWEB#1502](http://dev.mconf.org/redmine/issues/1502)] Global admins can accept their own request to a space and choose the role.
+* [[MWEB#1503](http://dev.mconf.org/redmine/issues/1503)] Improve the search for users in the management page search by terms instead of exact phrase and with new filters.
 * [[MWEB#1297](http://dev.mconf.org/redmine/issues/1297)] Use a single simple and clean layout for all emails. Also reviewed the content of several emails.
 * [[MWEB#1522](http://dev.mconf.org/redmine/issues/1522)] Use complete links in all emails (e.g. "http://mconf.org/login" instead of "[login](http://mconf.org/login)").
 * [[MWEB#1140](http://dev.mconf.org/redmine/issues/1140)] Fetch and store default web conference configurations. Used to make the list of conference layouts dynamic.
@@ -21,6 +22,22 @@
 * [[MWEB#1482](http://dev.mconf.org/redmine/issues/1482)] Improve the options to playback/download recordings with better strings, tooltips, and making links to files trigger a download of the file instead of a playback.
 * [[MWEB#1530](http://dev.mconf.org/redmine/issues/1530)] Fix notifications not being sent for join requests and invitations.
 * [[MWEB#1141](http://dev.mconf.org/redmine/issues/1141)] Now the configs of a web conference server are automatically fetched and saved in the db. The list of layouts will then be automatically updated to match the list in the web conference server.
+* [[MWEB#1512](http://dev.mconf.org/redmine/issues/1512)] Disable spaces when the last admin is disabled or destroyed.
+* [[MWEB#1547](http://dev.mconf.org/redmine/issues/1547)] Form to invite people to a conference wasn't focusing the right component and generated error.
+* [[MWEB#1554](http://dev.mconf.org/redmine/issues/1554)] Require authentication in the feedback form.
+* [[MWEB#1546](http://dev.mconf.org/redmine/issues/1546)] Fix error when a recent activity for a join request had an unexpected owner.
+* [[MWEB#1551](http://dev.mconf.org/redmine/issues/1551)] Fix invalid filter in /manage/users when the query is an email.
+* [[MWEB#1583](http://dev.mconf.org/redmine/issues/1583)] Added an option set the format of dial numbers and automatically generate them.
+* [[MWEB#1584](http://dev.mconf.org/redmine/issues/1584)] Show a room's dial number to the users in case it is set.
+* [[MWEB#1513](http://dev.mconf.org/redmine/issues/1513)] Admins are now always moderators in all web conference rooms they join.
+* [[MWEB#1398](http://dev.mconf.org/redmine/issues/1398)] Fix: `(ActionController::UnknownFormat) "ActionController::UnknownFormat"`.
+* [[MWEB#1185](http://dev.mconf.org/redmine/issues/1185)] Use I18n to format dates in the events so dates are formatted according to the language used.
+* [[MWEB#1618](http://dev.mconf.org/redmine/issues/1618)] Fix downloaded attachments being always empty.
+* [[MWEB#1616](http://dev.mconf.org/redmine/issues/1616)] Send "invitation-url" as metadata when creating a room, used by the mobile client.
+* [[MWEB#1480](http://dev.mconf.org/redmine/issues/1480)] Resque notification workers should test if object must still be notified by the time it's run, preventing double or missing notifications due to race conditions.
+* [[MWEB#1639](http://dev.mconf.org/redmine/issues/1639)] Change redirection of the cancel button when editing a user's account to go back to the home page, when the user is editing his own account, or to go back to the user management page, when an admin is editing a user's account.
+
+
 * Update the default apache config to prevent the BEAST attack
 * Fix recent activities for destroyed attachments
 * Create a recent activity when the logo of a space is updated.
@@ -29,10 +46,23 @@
 * Search for more than one word separatly in user management.
 * Setup mailcatcher (development only).
 * Correctly highlight multiple words when searching for users in the management page.
+* Fix webconf join on tablets, wasn't triggering the mobile client.
+* Remove group :assets from Gemfile, not used on Rails 4 anymore.
+* Modifications to factories, calls and spec_helper to speed up tests (development only).
+* Set all resque processes in a single monit group.
+* Fix inexistent profile right after a user is created.
+* Add option to set the redis database that should be used, allowing the application to connect to an external redis server.
+* Strip domain from usernames that are emails for new LDAP users.
+* Use case-insensitive search for users on LDAP sign in.
+* Allow sign in using email on LDAP.
+* Use resque-timeout-lock to prevent jobs from being executed more than once.
 
-*** Add different filters to user manage search
 
 
+Note:
+
+* Requires an update in Apache's host configuration.
+* Requires an update in monit's config file.
 **19/03/2015 _(migração para a versão 2)_**
 
 A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre elas estão a correção de diversos bugs, atualização de praticamente todas as bibliotecas base, melhorias no desempenho e segurança e um design mais agradável para o usuário.
