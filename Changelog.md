@@ -3,6 +3,28 @@
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [3806d89abd](https://github.com/mconf-ufrgs/mconf-web/commit/3806d89abd2cdec8541005ede5a642816f17d5a9))
 
 
+**07/08/2015** _Em desenvolvimento_
+
+* [[MWEB#1290](http://dev.mconf.org/redmine/issues/1290)] Users can now unregister from an event.
+* [[MWEB#1220](http://dev.mconf.org/redmine/issues/1220)] When an anonymous user is registering for an event, now it gets the option to sign in first.
+* [[MWEB#1289](http://dev.mconf.org/redmine/issues/1289)] Require email registration when an anonymous registers in an event.
+* [[MWEB#1050](http://dev.mconf.org/redmine/issues/1050)] Don't create an activity in the user's timeline when updating a resource (e.g. a space) without changing any information.
+* [[MWEB#1415](http://dev.mconf.org/redmine/issues/1415)] Return json responses for common errors (404, 500, 403).
+* [[MWEB#1469](http://dev.mconf.org/redmine/issues/1469)] Remove unnecessary emails when a user is registered by an admin and the flag "require admin approval" is set.
+* [[MWEB#1481](http://dev.mconf.org/redmine/issues/1481)] Web conference rooms of private spaces are now create as public by default.
+* [[MWEB#1153](http://dev.mconf.org/redmine/issues/1153)] Allow admins to permanently remove users and spaces.
+* [[MWEB#1502](http://dev.mconf.org/redmine/issues/1502)] Global admins can accept their own request to a space and choose the role.
+* [[MWEB#1297](http://dev.mconf.org/redmine/issues/1297)] Use a single simple and clean layout for all emails. Also reviewed the content of several emails.
+* [[MWEB#1522](http://dev.mconf.org/redmine/issues/1522)] Use complete links in all emails (e.g. "http://mconf.org/login" instead of "[login](http://mconf.org/login)").
+* Update the default apache config to prevent the BEAST attack
+* Fix recent activities for destroyed attachments
+* Create a recent activity when the logo of a space is updated.
+* Don't create public activities when resources are updated but nothing changed (e.g. saving a post without changing the title or description).
+* Participant can now cancel registration on event via email.
+* Search for more than one word separatly in user management.
+* Setup mailcatcher (development only).
+
+
 **19/03/2015 _(migração para a versão 2)_**
 
 A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre elas estão a correção de diversos bugs, atualização de praticamente todas as bibliotecas base, melhorias no desempenho e segurança e um design mais agradável para o usuário.
