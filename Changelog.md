@@ -3,7 +3,7 @@
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e330251](https://github.com/mconf-ufrgs/mconf-web/commit/e3302516066465314a14d8d1a158d6b9ab2b598b))
 
 
-**07/08/2015** _Em desenvolvimento_
+### 07/08/2015 (_Em desenvolvimento_)
 
 * [[MWEB#1290](http://dev.mconf.org/redmine/issues/1290)] Users can now unregister from an event.
 * [[MWEB#1220](http://dev.mconf.org/redmine/issues/1220)] When an anonymous user is registering for an event, now it gets the option to sign in first.
@@ -77,7 +77,7 @@ Note:
 * Requires an update of logrotate's configuration file.
 
 
-**19/03/2015 _(migração para a versão 2)_**
+### 19/03/2015 _(migração para a versão 2)_
 
 A migração para a versão 2.0 inclui inúmeras mudanças na aplicação. Entre elas estão a correção de diversos bugs, atualização de praticamente todas as bibliotecas base, melhorias no desempenho e segurança e um design mais agradável para o usuário.
 
@@ -90,7 +90,7 @@ A migração para esta versão é mais complexa que uma atualização de versão
 
 * Update the links to the documentation in the frontpage
 
-**07/10/2013**
+### 07/10/2013
 
 * [#984] Fix wrong message in the email sent to the admins of a space confirming that a user
 accepted or rejected an invitation to join the space.
@@ -99,11 +99,11 @@ accepted or rejected an invitation to join the space.
 * Remove option to invite people to spaces via email only -- now only people registered can be invited (a7d9d1f).
 * Fix error when the user name passed to the application in the login via federation was not in UTF-8 (0b8b82e).
 
-**26/08/2013**
+### 26/08/2013
 
 * [#874] Add links to the documentation of "Mconf on Moodle" in the frontpage.
 
-**15/08/2013**
+### 15/08/2013
 
 * [#926] Allow more types of users to record meetings.
 * [#944] Users should only be able to record in rooms they are moderators of.
@@ -111,7 +111,7 @@ accepted or rejected an invitation to join the space.
 * [#908] Fix permission error when a user tried to update all of his recordings (in `/home/recordings`).
 * [#874] Add links to the documentation in the frontpage.
 
-**18/07/2013**
+### 18/07/2013
 
 * [#756] Use the correct locale to display success message when changing languages.
 * [#630] Mark private messages as read when user clicks to read them.
@@ -124,7 +124,7 @@ accepted or rejected an invitation to join the space.
 * [#763] Fix wrong error messages when a private message fails to be sent.
 * [#820] The role "invited" in spaces is now functional and explained in the interface.
 
-**24/06/2013**
+### 24/06/2013
 
 * [#807] Add information about Mconf-Mobile and links to download in the pages that are used to join a webcoference from a mobile device.
 * [#789] New pages to join the conference when invited, to make clear the separation between user login and user access to a room (that doesn't necessarily require a login but might require an access code).
@@ -132,7 +132,7 @@ accepted or rejected an invitation to join the space.
 * [#821] Translated user roles in spaces ("Admin", "Member", "Invited").
 * [#837] Change the name of the room when a user changes his login (affects the welcome message shown in the webconference).
 
-**14/06/2013**
+### 14/06/2013
 
 * [#817] When a user tries to access the page to send a join request to a space he's already a member of he is redirected to the space's home page.
 * [#829] Added a button to force meetings to be closed.
@@ -143,19 +143,19 @@ accepted or rejected an invitation to join the space.
 * [#812] Fix unclosed \<b\> tags in the user's home page.
 * [#671] Ignore blank timezones (if the user has a blank timezone will use the site's timezone).
 
-**31/05/2013**
+### 31/05/2013
 
 * [#724] Fix error when sending webconference invitations to multiple emails.
 * [#775] Fix dialog box that shows the user data from the federation.
   * **Important:** Requires an update in the configurations of Apache. See [this page](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth#configuration) for instructions. [This link](https://github.com/mconf/mconf-web/blob/master/config/webserver/apache2_shibboleth.example) points to the file with the content that should be updated.
 * [#770] Improve the layout of the footer in the frontpage.
 
-**26/05/2013**
+### 26/05/2013
 
 * [#770] Updated the information and layout of the footer.
 * Fix wrong user information on login.
 
-**17/05/2013**
+### 17/05/2013
 
 * [#718] Rooms that belongs to disabled users or spaces cannot be accessed
 * [#759] Removed text that says that the user can change his room id (he can't)
@@ -166,6 +166,6 @@ accepted or rejected an invitation to join the space.
 * [#530] Add options to configure an external help page (when configured the website will have links pointing to http://www.ufrgs.br/cpd/servicos/redes-e-comunicacao/webconferencia-mconf)
 * Updated translations
 
-**10/05/2013**
+### 10/05/2013
 
 * First version
