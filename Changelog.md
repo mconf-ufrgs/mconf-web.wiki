@@ -3,7 +3,7 @@
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e330251](https://github.com/mconf-ufrgs/mconf-web/commit/e3302516066465314a14d8d1a158d6b9ab2b598b))
 
 
-### 07/08/2015 (_Em desenvolvimento_)
+### 10/08/2015
 
 * [[MWEB#1290](http://dev.mconf.org/redmine/issues/1290)] Users can now unregister from an event.
 * [[MWEB#1220](http://dev.mconf.org/redmine/issues/1220)] When an anonymous user is registering for an event, now it gets the option to sign in first.
@@ -40,13 +40,13 @@
 * [[MWEB#1552](http://dev.mconf.org/redmine/issues/1552)] Allow space admins to remove users from the space.
 * [[MWEB#1651](http://dev.mconf.org/redmine/issues/1651)] Added a rake task to generate dial numbers for all rooms.
 * [[MWEB#1475](http://dev.mconf.org/redmine/issues/1475)] Fix issues when web conference servers are removed and created again.
-* [[MWEB#1604](http://dev.mconf.org/redmine/issues/1604)] Global admins can now add users to spaces. THe user will receive a notification about it. Only available for global admins, not for space admins.
+* [[MWEB#1604](http://dev.mconf.org/redmine/issues/1604)] Global admins can now add users to spaces. The user will receive a notification about it. Only available for global admins, not for space admins.
 * [[MWEB#1676](http://dev.mconf.org/redmine/issues/1676)] Fix bug when filtering past events by ASC order in a space.
 * [[MWEB#1636](http://dev.mconf.org/redmine/issues/1636),[MWEB#1637](http://dev.mconf.org/redmine/issues/1637)] Add support for BigBlueButton 0.9. The API stays the same, but now the application accepts set the web conference server's version to 0.9.
 * [[MWEB#1685](http://dev.mconf.org/redmine/issues/1685)] Fix the total number of spaces in the management page.
 * [[MWEB#1695](http://dev.mconf.org/redmine/issues/1695)] Remove unnecessary calls to `setConfigXML` when there are no options specified by the user.
 * [[MWEB#1704](http://dev.mconf.org/redmine/issues/1704)] Allow global admins to edit the background image of web conference rooms (works for Mconf-Live only, not available on BigBlueButton).
-* Update the default apache config to prevent the BEAST attack
+* Update the default apache config to prevent the [BEAST](http://www.contextis.com/resources/blog/server-technologies-https-beast-attack/) attack
 * Fix recent activities for destroyed attachments
 * Create a recent activity when the logo of a space is updated.
 * Don't create public activities when resources are updated but nothing changed (e.g. saving a post without changing the title or description).
