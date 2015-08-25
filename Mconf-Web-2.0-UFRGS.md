@@ -27,6 +27,16 @@ Configurações básicas:
 * Enable event module: *--marcar--*
 * Enable local authentication: *--marcar--*
 * Allow users to create new accounts:  *--desmarcar--*
+* Enrollments allowed to record:
+
+    ```
+Docente
+Técnico-Administrativo
+Funcionário de Fundações da UFRGS
+Tutor de disciplina
+Professor visitante
+Colaborador convidado
+    ```
 
 Para a autenticação Shibboleth:
 
