@@ -16,16 +16,15 @@ Acessar a página de configuração da aplicação (mais detalhes [aqui](https:/
 
 Configurações básicas:
 
-* Application Domain: colocar o domínio atribuído ao site.
+* Application domain: `mconf.ufrgs.br`
 * Language: `pt-br`
 * Allow users to create new accounts: *--desmarcar--*
-* Enable event module: *--marcar--*
 * Timezone: `(GMT-03:00) Brasília`
-* Application domain: `mconf.ufrgs.br`
+* Enable event module: *--marcar--*
 * Automatically set the recording flag when creating a web conference: *--marcar--*
 * Require admins to approve new registrations: *--desmarcar--*
 * Enable event module: *--marcar--*
-* Enable local authentication: *--marcar--*
+* Enable local authentication: *--desmarcar--*
 * Allow users to create new accounts:  *--desmarcar--*
 * Enrollments allowed to record:
 
@@ -55,20 +54,9 @@ shib-.*
 * "Shibboleth: Field for principal name (unique ID)": `mail`
 * "Shibboleth: Field for login": `uid`
 * "Shibboleth: Always create new account": *--marcar--*
+* "Shib update users": *--desmarcar--*
 
 Com essas configurações o acesso através da federação já deve estar funcionando.
-
-Configurações do SMTP para utilizar uma **conta do Gmail** (normalmente a maneira mais fácil de testar o envio de emails inicialmente):
-
-* SMTP login: `ufrgs@mconf.org`
-* SMTP password: *--consultar equipe--*
-* SMTP server: `smtp.gmail.com`
-* SMTP domain: `gmail.com`
-* SMTP port: `587`
-* Use TLS in SMTP: *--marcar--*
-* Auto start TLS in SMTP: *--marcar--*
-* SMTP authentication type: `plain`
-* SMTP sender: `ufrgs@mconf.org` (ou outro)
 
 Configurações do SMTP para utilizar um **servidor de emails no localhost**:
 
@@ -80,12 +68,24 @@ Configurações do SMTP para utilizar um **servidor de emails no localhost**:
 * Use TLS in SMTP: *--não marcar--*
 * Auto start TLS in SMTP: *--não marcar--*
 * SMTP authentication type: *--deixar em branco--*
+* SMTP sender: `naoresponda@ufrgs.br` (ou outro)
+
+Como alternativa, configurações do SMTP para utilizar uma **conta do Gmail** (normalmente a maneira mais fácil de testar o envio de emails inicialmente):
+
+* SMTP login: `ufrgs@mconf.org`
+* SMTP password: *--consultar equipe--*
+* SMTP server: `smtp.gmail.com`
+* SMTP domain: `gmail.com`
+* SMTP port: `587`
+* Use TLS in SMTP: *--marcar--*
+* Auto start TLS in SMTP: *--marcar--*
+* SMTP authentication type: `plain`
 * SMTP sender: `ufrgs@mconf.org` (ou outro)
 
 Na aba "Web Conference", haverá um servidor de web conferência já pré-cadastrado. Modifcar as configurações deste servidor para:
 
 * Name: `Default Server`
-* URL: `http://lb.mconf.org/bigbluebutton/api`
+* URL: `http://lb2.mconf.org/bigbluebutton/api`
 * Security Salt: *--consultar equipe--*
-* Version: `0.8`
+* Version: `0.9`
 * String ID: `default-server`
