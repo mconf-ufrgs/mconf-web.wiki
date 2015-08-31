@@ -1,6 +1,25 @@
-## Changelog
-
 (List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e330251](https://github.com/mconf-ufrgs/mconf-web/commit/e3302516066465314a14d8d1a158d6b9ab2b598b))
+
+### 31/08/2015
+
+* [#1651] New rake task to set a new dial number for all web conference rooms. To use it, set a dial number pattern in the website and run `rake mconf:generate_dial_numbers` to set dial numbers on all rooms
+* [#1404] Now the "principal name" is used as the identifier for `ShibToken`s. There's a migration related to this change, please read: https://github.com/mconf/mconf-web/wiki/Shibboleth:-migrate-users-to-use-EPPN
+* [#1423] User information (email and name) are now automatically updated when the user signs in via Shibboleth. Will only happen if the flag `shib_update_users` is enabled in the website and if the user account was created by Shibboleth (so existent accounts associated with Shibboleth credentials will not be automatically updated). The flag `shib_update_users` is disabled by default. If enabled, the information that is automatically updated will also not be editable by the user anymore, to prevent confusion. There's a migration related to this change, please read: https://github.com/mconf/mconf-web/wiki/Shibboleth:-migrate-users-to-use-EPPN
+* [#1368] Users that have accounts created by Shibboleth are not able to sign in locally anymore, only via Shibboleth. They are also not able to change their password anymore, since their password on Mconf-Web has no use. There's a migration related to this change, please read: https://github.com/mconf/mconf-web/wiki/Shibboleth:-migrate-users-to-use-EPPN
+* [#1711] Superusers are now able to sign in even without an active enrollment. To remove access to superusers, just make them normal users again.
+* [#1709] Dates in invitations to meetings now observe daylight savings time.
+* [#1708] The list of enrollments that can record meetings is now configurable in the management page (not hard-coded anymore).
+* Fix strings with using the wrong language for Android/iOS tooltips.
+
+
+Notes:
+
+* Important changes related to Shibboleth:
+  * Users that sign in only using Shibboleth will not be able to edit their email and name. These attributes will be updated automatically from the data received from Shibboleth every time the user signs in. There's a flag to enable/disable this automatic update that is `false` by default, meaning the attributes will not be automatically updated.
+  * Now the application uses the field configure as the "principal name" as the identifier for the tokens used to sign in people via Shibboleth. There's a migration to automatically update all tokens to use the new identifier.
+  * Users that were created via Shibboleth but later had local authentication enabled for them (by setting a password), will lose access to the local authentication. This has to be fixed by setting `new_account=false` to their `ShibToken`s.
+  * There's a wiki page with more information about these changes and troubleshoot: https://github.com/mconf/mconf-web/wiki/Shibboleth:-migrate-users-to-use-EPPN
+
 
 
 ### 10/08/2015
