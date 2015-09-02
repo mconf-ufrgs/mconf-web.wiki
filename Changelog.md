@@ -9,6 +9,14 @@
 * [#1711] Superusers are now able to sign in even without an active enrollment. To remove access to superusers, just make them normal users again.
 * [#1709] Dates in invitations to meetings now observe daylight savings time.
 * [#1708] The list of enrollments that can record meetings is now configurable in the management page (not hard-coded anymore).
+* [#1465] Fix cropping for small images and make the redirects after the crop more consistent.
+* [#1763] New options to moderate spaces and to forbid users to create spaces. Spaces created with moderation will not be seen by any user other than the creator until an admin approves it. If the option to forbid users to create spaces is set, only admins will be able to create spaces.
+* [#1737] Fix creation of recent activities when a user signs in via Shibboleth.
+* [#1681] Users can't request to join a space they already belong to.
+* [#1719] Fix redirects that would occasionally send the user back to a modal window that would not actually open as a modal window.
+* [#1721] Fix redirects that would occasionally send the user back to a conference or the feedback form right after signing in.
+* [#1769] Fix enabling the input for the message when inviting people to a space, it was always disabled when it shouldn't.
+* [#1778] Update the data in Shibboleth tokens after every successful user sign in. So now checking the data in the session or checking the data in `ShibToken#data` should be the same when a user is signed in via Shibboleth.
 * Fix strings with using the wrong language for Android/iOS tooltips.
 
 
