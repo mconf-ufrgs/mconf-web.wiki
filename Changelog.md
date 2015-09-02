@@ -1,6 +1,6 @@
-(List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e375304](https://github.com/mconf-ufrgs/mconf-web/commit/e375304d6e7a8f80bd1f9381cacb8cfc16c9bc01))
+(List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e6edf31](https://github.com/mconf-ufrgs/mconf-web/commit/e6edf311e3f8cbde697503cc6bbf1930d1efb963))
 
-### 31/08/2015
+### 02/09/2015
 
 * [#1651] New rake task to set a new dial number for all web conference rooms. To use it, set a dial number pattern in the website and run `rake mconf:generate_dial_numbers` to set dial numbers on all rooms
 * [#1404] Now the "principal name" is used as the identifier for `ShibToken`s. There's a migration related to this change, please read: https://github.com/mconf/mconf-web/wiki/Shibboleth:-migrate-users-to-use-EPPN
