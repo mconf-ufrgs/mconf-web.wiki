@@ -49,9 +49,9 @@ ufrgsVinculo
 uid
 shib-.*
     ```
-* "Shibboleth: Field for email": `mail`
-* "Shibboleth: Field for name": `cn`
-* "Shibboleth: Field for principal name (unique ID)": `mail`
+* "Shibboleth: Field for email": `Shib-inetOrgPerson-mail`
+* "Shibboleth: Field for name": `Shib-inetOrgPerson-cn`
+* "Shibboleth: Field for principal name (unique ID)": `Shib-inetOrgPerson-mail`
 * "Shibboleth: Field for login": `uid`
 * "Shibboleth: Always create new account": *--marcar--*
 * "Shib update users": *--desmarcar--*
