@@ -1,4 +1,9 @@
-(List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [e6edf31](https://github.com/mconf-ufrgs/mconf-web/commit/e6edf311e3f8cbde697503cc6bbf1930d1efb963))
+(List of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-ufrgs/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?fields[]=tags&operators[tags]=%3D&set_filter=1&values[tags][]=ufrgs). Last revision considered: [0083bc2](https://github.com/mconf-ufrgs/mconf-web/commit/0083bc29f6ec942bd42df974862598c221a8420d))
+
+### 30/03/2016
+
+* [#1895] Fix cookie overflow after signing in via Shibboleth. Now the user data is not stored in the session anymore, only in the database. The session has a simple flag indicating if the user signed in via Shibboleth or not.
+* [#1843] Automatically generate unique usernames when creating accounts via Shibboleth and LDAP to avoid conflicts if users had the same name, for example.
 
 ### 02/09/2015
 
